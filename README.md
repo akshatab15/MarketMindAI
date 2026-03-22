@@ -1,4 +1,4 @@
-# Autonomous Multi-Agent AI Council for Social Media Strategy
+# MarketMindAI – Multi-Agent AI Social Media Strategy System ✅
 
 A full-stack hackathon project that simulates a complete AI marketing team. Six specialized AI agents debate social media strategy in real time, reach a consensus, generate platform-specific content with an **AI-generated image**, and publish to **Bluesky** after a human approval step.
 
